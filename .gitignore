@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+.expo/
+
+# Android / Gradle
+Mobile/WareHubMobile/android/.gradle/
+Mobile/WareHubMobile/android/app/build/
+Mobile/WareHubMobile/android/build/
+Mobile/WareHubMobile/android/local.properties
+
+# Logs & Environment
+*.log
+.env
+.env.local

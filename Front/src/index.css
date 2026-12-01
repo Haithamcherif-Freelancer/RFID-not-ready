@@ -1,0 +1,193 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  
+  html.light {
+    color-scheme: light;
+  }
+
+  body {
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  html.light body {
+    background: #F5F7FA;
+    color: #111827;
+  }
+
+  html.dark body {
+    background: #121215;
+    color: #F4F4F6;
+  }
+}
+
+/* Custom Sleek Scrollbar matching reference UI */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(210, 248, 34, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D2F822;
+}
+
+/* Glassmorphism & Elevation Utilities */
+.glass-panel {
+  background: rgba(20, 31, 48, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.light .glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+html.light [class*="bg-[#121215]"],
+html.light [class*="bg-[#131316]"],
+html.light [class*="bg-[#18181D]"],
+html.light [class*="bg-[#1B1B20]"],
+html.light [class*="bg-[#1C1C21]"],
+html.light [class*="bg-[#1C1C21]/"],
+html.light [class*="bg-[#1E1E24]"],
+html.light [class*="bg-[#090E18]"] {
+  background-color: #FFFFFF !important;
+}
+
+html.light [class*="bg-[#24242B]"],
+html.light [class*="bg-[#25252C]"],
+html.light [class*="bg-[#25252A]"],
+html.light [class*="bg-[#2A2A32]"],
+html.light [class*="bg-[#2A2A33]"],
+html.light [class*="bg-[#2C2C34]"] {
+  background-color: #F1F5F9 !important;
+}
+
+html.light [class*="bg-black/25"],
+html.light [class*="bg-black/35"] {
+  background-color: #F1F5F9 !important;
+}
+
+html.light [class*="text-[#F4F4F6]"],
+html.light [class~="text-white"] {
+  color: #172033 !important;
+}
+
+html.light [class*="text-[#8E8E98]"] {
+  color: #526078 !important;
+}
+
+html.light [class*="text-[#D2F822]"] {
+  color: #4D6500 !important;
+}
+
+html.light [class*="text-[#38BDF8]"] {
+  color: #0369A1 !important;
+}
+
+html.light [class*="text-[#22C55E]"] {
+  color: #15803D !important;
+}
+
+html.light [class*="text-[#22D3EE]"] {
+  color: #0E7490 !important;
+}
+
+html.light [class*="text-[#9D8DF1]"] {
+  color: #6D28D9 !important;
+}
+
+html.light [class*="text-[#F59E0B]"] {
+  color: #A16207 !important;
+}
+
+html.light [class*="text-[#EF4444]"] {
+  color: #B91C1C !important;
+}
+
+html.light [class~="text-gray-300"],
+html.light [class~="text-gray-400"],
+html.light [class~="text-slate-400"] {
+  color: #475569 !important;
+}
+
+html.light [class*="border-white/"] {
+  border-color: rgba(15, 23, 42, 0.14) !important;
+}
+
+html.light [class*="divide-white/"] > :not([hidden]) ~ :not([hidden]) {
+  border-color: rgba(15, 23, 42, 0.1) !important;
+}
+
+html.light [class*="hover:bg-white/"]:hover {
+  background-color: rgba(15, 23, 42, 0.045) !important;
+}
+
+html.light [class*="hover:bg-[#25252C]"]:hover,
+html.light [class*="hover:bg-[#2C2C34]"]:hover {
+  background-color: #E8EEF5 !important;
+}
+
+html.light [class*="hover:text-[#F4F4F6]"]:hover {
+  color: #111827 !important;
+}
+
+html.light input:not([type="checkbox"]):not([type="radio"]),
+html.light textarea,
+html.light select {
+  background-color: #FFFFFF !important;
+  color: #172033 !important;
+  border-color: rgba(15, 23, 42, 0.18) !important;
+}
+
+html.light input::placeholder,
+html.light textarea::placeholder {
+  color: #64748B;
+  opacity: 1;
+}
+
+html.light table tbody tr:hover {
+  background-color: rgba(15, 23, 42, 0.035);
+}
+
+html.light .glass-panel {
+  color: #172033;
+}
+
+html.light ::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.04);
+}
+
+.glow-edge {
+  position: relative;
+}
+
+.glow-edge::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.4), rgba(34, 211, 238, 0.1), transparent);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
